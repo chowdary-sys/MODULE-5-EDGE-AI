@@ -1,0 +1,6 @@
+{
+  "name": "23CIT73 AI Edge Computing Lab",
+  "description": "Interactive Edge Server simulation workbench and unified report generator for Module V healthcare case studies: ARDS pulse oximetry, hypotension prediction, heat index monitoring, and encrypted edge-to-cloud storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
